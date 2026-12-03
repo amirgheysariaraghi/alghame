@@ -1,4 +1,4 @@
-/* تنظیمات پایه */
+۷/* تنظیمات پایه */
 * {
     margin: 0;
     padding: 0;
@@ -256,4 +256,31 @@ footer h3 {
     .author {
         text-align: center;
     }
+}
+/* استایل عکس خبر جدید (پوستر) */
+.news-poster-img {
+    width: 100%;
+    height: auto;
+    max-height: 450px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    border: 2px solid #ef4444;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.news-text p {
+    margin-bottom: 10px;
+    text-align: justify;
+    color: #d1d5db;
+    font-size: 0.95rem;
+    line-height: 1.8;
+}
+
+.hashtags {
+    color: #60a5fa !important;
+    font-size: 0.9rem !important;
+    text-align: left !important;
+    margin-top: 15px !important;
+    direction: ltr; /* برای نمایش بهتر هشتگ‌ها */
 }
